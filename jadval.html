@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murabbiylar va jadval | Burgut Fitnes</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, sans-serif; color: #1b1b1f; background: #fff; }
+  a { color: inherit; text-decoration: none; }
+  .quti { max-width: 1000px; margin: auto; padding: 0 20px; }
+  header { border-bottom: 1px solid #eee; }
+  header .quti, nav { display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 24px; }
+  header .quti { padding-top: 16px; padding-bottom: 16px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .logo::before { content: ""; width: 28px; height: 28px; border-radius: 50%; background: #f4511e; }
+  nav { font-size: 14px; color: #555; }
+  .faol { color: #f4511e; font-weight: 600; }
+  .tugma { background: #f4511e; color: #fff; border: 0; border-radius: 8px;
+    padding: 12px 18px; font: 600 14px inherit; cursor: pointer; }
+  section { margin: 56px auto; }
+  h1, h2 { font-size: 26px; margin-bottom: 8px; }
+  .izoh { color: #666; font-size: 14px; margin-bottom: 24px; }
+  .uchlik { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .karta { border: 1px solid #eee; border-radius: 12px; overflow: hidden; }
+  .rasm { display: grid; place-items: center; height: 220px; background: #fff3ec;
+    color: #777; font-size: 12px; text-align: center; }
+  .karta div:last-child { padding: 14px; }
+  .karta p { color: #666; font-size: 12px; margin-top: 4px; }
+  .jadval { overflow-x: auto; border: 1px solid #eee; border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+  th, td { padding: 12px 14px; }
+  th { background: #fff3ec; }
+  tr:nth-child(even) td { background: #fafafa; }
+  .pastki { display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch; }
+  .forma { flex: 2 1 340px; border: 1px solid #eee; border-radius: 12px; padding: 24px; }
+  .manzil { flex: 1 1 240px; background: #fff3ec; border-radius: 12px; padding: 20px; font-size: 14px; }
+  .manzil b { display: block; color: #f4511e; font-size: 12px; margin-top: 14px; }
+  .manzil .rasm { background: #fff; border-radius: 8px; height: 120px; margin-top: 16px; }
+  label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 14px; }
+  input { display: block; width: 100%; margin-top: 6px; padding: 11px;
+    border: 1px solid #ddd; border-radius: 8px; font: inherit; }
+  .xabar { background: #e8f6ec; color: #17602f; padding: 12px; border-radius: 8px; margin-bottom: 16px; }
+  footer { background: #1b1b1f; color: #bbb; font-size: 13px; padding: 40px 0 20px; line-height: 1.9; }
+  footer strong { color: #fff; }
+  footer a { display: block; }
+  footer small { display: block; margin-top: 24px; color: #777; }
+</style>
+</head>
+<body>
+<header><div class="quti">
+  <a class="logo" href="jadval.html">Burgut Fitnes</a>
+  <nav>
+    <a href="#">Bosh sahifa</a>
+    <a href="#">Abonementlar</a>
+    <a class="faol" href="jadval.html">Murabbiylar va jadval</a>
+    <a class="tugma" href="#sinov">Bepul sinov darsi</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="quti">
+  <h1>Murabbiylarimiz</h1>
+  <p class="izoh">Har bir yo‘nalishning o‘z ustasi bor.</p>
+  <div class="uchlik">
+  
+    <article class="karta">
+      <div class="rasm">RASM<br>murabbiy rasmi</div>
+      <div><h3>Jasur Karimov</h3><p>Kuch mashqlari · 7 yillik tajriba</p></div>
+    </article>
+  
+    <article class="karta">
+      <div class="rasm">RASM<br>murabbiy rasmi</div>
+      <div><h3>Dilnoza Rahimova</h3><p>Fitnes va yoga · 5 yillik tajriba</p></div>
+    </article>
+  
+    <article class="karta">
+      <div class="rasm">RASM<br>murabbiy rasmi</div>
+      <div><h3>Sardor Aliyev</h3><p>Boks · sport ustasi</p></div>
+    </article>
+  
+  </div>
+</section>
+
+<section class="quti">
+  <h2>Guruh mashg‘ulotlari jadvali</h2>
+  <p class="izoh">Guruhga yozilish — abonement bilan bepul.</p>
+  <div class="jadval"><table>
+    <tr><th>Kun</th><th>08:00</th><th>18:00</th><th>20:00</th></tr>
+    
+    <tr><td>Dushanba</td><td>Yoga</td><td>Boks</td><td>Funksional</td></tr>
+    
+    <tr><td>Seshanba</td><td>Funksional</td><td>Yoga</td><td>Boks</td></tr>
+    
+    <tr><td>Chorshanba</td><td>Yoga</td><td>Boks</td><td>Funksional</td></tr>
+    
+    <tr><td>Payshanba</td><td>Funksional</td><td>Yoga</td><td>Boks</td></tr>
+    
+    <tr><td>Juma</td><td>Yoga</td><td>Funksional</td><td>Boks</td></tr>
+    
+    <tr><td>Shanba</td><td>—</td><td>Boks</td><td>Yoga</td></tr>
+    
+  </table></div>
+</section>
+
+<section class="quti pastki" id="sinov">
+  <form class="forma" id="forma">
+    <h2>Sinov darsiga yozilish</h2>
+    <p class="izoh">Murabbiy 1 soat ichida qo‘ng‘iroq qiladi.</p>
+    
+    <label>Ismingiz<input name="ism" placeholder="Masalan: Aziz" required></label>
+    <label>Telefon<input name="telefon" type="tel" placeholder="+998 __ ___ __ __" required></label>
+    <label>Yo‘nalish<input name="yonalish" placeholder="Fitnes / Boks / Yoga" required></label>
+    <button class="tugma">Yozilish</button>
+    <p class="xabar" id="xabar" role="status" hidden style="margin-top:16px">Forma to‘g‘ri to‘ldirildi. Bu o‘quv sahifasi, ariza yuborilmaydi.</p>
+  </form>
+  <aside class="manzil">
+    <h3>Bizning manzil</h3>
+    <b>Manzil</b>Farg‘ona sh., Al-Farg‘oniy ko‘chasi, 12
+    <b>Telefon</b>+998 90 000 00 00
+    <b>Ish vaqti</b>Har kuni 06:00–23:00
+    <div class="rasm">RASM<br>xarita</div>
+  </aside>
+</section>
+</main>
+
+<footer><div class="quti">
+  <div class="uchlik">
+    <div><strong>Burgut Fitnes</strong><br>Zamonaviy sport zal · Farg‘ona</div>
+    <div><strong>Aloqa</strong><br>Farg‘ona sh., Al-Farg‘oniy ko‘chasi, 12<br>+998 90 000 00 00<br>Har kuni 06:00–23:00</div>
+    <div><strong>Sahifalar</strong><a href="#">Bosh sahifa</a><a href="#">Abonementlar</a><a href="jadval.html">Murabbiylar va jadval</a></div>
+  </div>
+  <small>© 2026 Burgut Fitnes · o‘quv loyihasi</small>
+</div></footer>
+<script>
+  document.getElementById("forma").addEventListener("submit", function (e) {
+    e.preventDefault();
+    this.reset();
+    document.getElementById("xabar").hidden = false;
+  });
+</script>
+</body>
+</html>
